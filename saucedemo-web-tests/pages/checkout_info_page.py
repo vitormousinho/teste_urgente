@@ -37,6 +37,7 @@ class CheckoutInfoPage(BasePage):
         """Fluent: fill form and continue."""
         self.fill_info(first, last, postal)
         self.click_continue()
+        self._wait_for_url("checkout-step-two", "Checkout overview did not load after submitting info")
 
     # ── Queries ────────────────────────────────────────────────────────────
 
